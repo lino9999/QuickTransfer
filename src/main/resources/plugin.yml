@@ -1,0 +1,21 @@
+name: QuickTransfer
+version: '1.0'
+main: com.Lino.quickTransfer.QuickTransfer
+api-version: '1.21'
+author: Lino
+description: Lightweight plugin for effortless item transfer to containers
+
+commands:
+  quicktransfer:
+    description: QuickTransfer admin commands
+    usage: /quicktransfer reload
+    permission: quicktransfer.admin
+    aliases: [qt]
+
+permissions:
+  quicktransfer.use:
+    description: Allows players to use QuickTransfer functionality
+    default: true
+  quicktransfer.admin:
+    description: Allows access to QuickTransfer admin commands
+    default: op
